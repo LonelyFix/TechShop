@@ -4,7 +4,7 @@
     for (let i = 0; i < inputs.length; i++) {
         input_values.push(inputs[i].value);
     }
-    alert()
+    alert("Отзыв оставлен!")
 }
 let button = document.querySelector('.btn');
 button.addEventListener('click', all);
