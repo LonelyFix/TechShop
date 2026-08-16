@@ -1,0 +1,167 @@
+:root{
+    --maincolor: #B6BCDB;
+    --secondcolor: #E5E5E5;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+h1, h2, h3{
+    font-family: "Jim Nightshade", cursive;
+}
+h1{
+    font-size: 60px;
+}
+h2{
+    font-size: 40px;
+
+}
+h3{
+    font-size: 24px;
+}
+a{
+    font-family: "Jim Nightshade", cursive;
+    color: black;
+    text-decoration: none;
+    font-size: 40px;
+    display: flex;
+    gap: 50px
+}
+p{
+    font-family: "Roboto", sans-serif;
+    font-size: 16px
+}
+button{
+    width: 200px;
+    height: 50px;
+}
+header{
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: space-evenly ;
+    align-items: center;
+    background-color: var(--maincolor);
+    position: fixed;
+    z-index: 1;
+    
+}
+main{
+    margin-top: 100px;
+}
+
+nav{
+    display: flex;
+    justify-content: space-evenly ;
+    gap: 50px
+}
+.main_section{
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+}
+.categories-list{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 60px;
+}
+.categories-item{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    
+}
+form{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    
+    
+}
+form>*{
+    width: 30vw;
+}
+input,textarea{
+    padding: 10px;
+    border-radius: 13px;
+}
+h2{
+    text-align: center;
+}
+.categories-button{
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+    justify-content: center;
+    margin-left: 50px;
+    gap: 50px;
+}
+.categories-list0{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 60px;
+    flex-wrap: wrap;
+}
+.logotype{
+    width: 50px;
+    height: 50px;
+}
+.bx-img{
+    width: 200px;
+    height: 200px;
+    
+}
+.tovari{
+    padding-left: 10px;
+    padding-right: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.tovar{
+    width: 200px;
+    height: 200px;
+}
+.smartphones{
+    display: flex;
+    justify-content: center;
+    align-items: end;
+}
+
+.bxslider{
+    z-index: 0;
+    left: 100px;
+}
+button{
+    background-color: #240078;
+    color: white;
+    border: none;
+    border-radius: 13px;
+}
+button:hover{
+    background-color: #3D00BD;
+    color: #F5F5F5;
+
+}
+.form_section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+}
+.slider{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
